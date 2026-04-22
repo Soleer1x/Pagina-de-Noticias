@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lindo News | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans text-gray-900">
+
+    <header class="bg-white border-b-4 border-red-600 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-4xl font-black tracking-tighter uppercase"><span class="text-red-600">Lindo</span> News</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex space-x-8 font-bold text-sm uppercase tracking-widest">
+                    <li><a href="index.html" class="text-red-600 border-b-2 border-red-600">Home</a></li>
+                    <li><a href="esporte-copa-2026.html" class="hover:text-red-600 transition">Esporte</a></li>
+                    <li><a href="mercado-financeiro-2026.html" class="hover:text-red-600 transition">Tecnologia</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+            <div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-2xl shadow-lg bg-black">
+                <a href="noticia-estreito-ormuz.html">
+                    <img src="https://picsum.photos/800/600?random=1" class="w-full h-full object-cover opacity-70 group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-0 p-8 bg-gradient-to-t from-black via-black/60 to-transparent">
+                        <span class="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded mb-3 inline-block">URGENTE</span>
+                        <h2 class="text-white text-3xl font-extrabold leading-tight group-hover:underline">
+                            Irã anuncia reabertura do Estreito de Ormuz durante o cessar-fogo
+                        </h2>
+                    </div>
+                </a>
+            </div>
+
+            <div class="md:col-span-2 group bg-white rounded-2xl shadow-md overflow-hidden flex flex-col md:flex-row border border-gray-200">
+                <a href="mercado-financeiro-2026.html" class="flex flex-col md:flex-row h-full">
+                    <img src="https://picsum.photos/400/300?random=10" class="w-full md:w-48 h-48 md:h-full object-cover group-hover:brightness-75 transition">
+                    <div class="p-6 flex flex-col justify-center">
+                        <span class="text-blue-600 text-xs font-bold uppercase mb-2">Mercado Digital</span>
+                        <h3 class="font-black text-xl leading-tight group-hover:text-blue-600 transition">
+                            Novas tecnologias impactam o mercado financeiro em 2026.
+                        </h3>
+                        <p class="text-gray-500 text-sm mt-3 line-clamp-2">Entenda como a IA e o DREX estão mudando a Faria Lima.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow hover:shadow-xl transition border-t-4 border-green-500 group">
+    <a href="esporte-copa-2026.html">
+        <img src="https://picsum.photos/400/300?random=3" class="rounded-lg mb-3 group-hover:brightness-90 transition">
+        <h4 class="font-bold text-sm group-hover:text-green-600">
+            Copa de 2026: Seleção inicia treinos para a fase de grupos.
+        </h4>
+        <p class="text-[10px] text-gray-400 mt-2 uppercase font-bold tracking-tighter">Clique para ler mais →</p>
+    </a>
+</div>
+
+            <div class="bg-white p-4 rounded-xl shadow hover:shadow-xl transition border-t-4 border-purple-500">
+                <img src="https://picsum.photos/400/300?random=4" class="rounded-lg mb-3">
+                <h4 class="font-bold text-sm">Exploração espacial: Base lunar brasileira completa 1 ano.</h4>
+            </div>
+
+        </div>
+
+        <section class="mt-16 border-t pt-10">
+            <h2 class="text-2xl font-black mb-8 flex items-center">
+                <span class="bg-red-600 w-2 h-8 mr-3"></span> VÍDEOS EM DESTAQUE
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white p-6 rounded-3xl shadow-inner border">
+                <div class="aspect-video rounded-xl overflow-hidden shadow-2xl">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/_7p9BPrQmfI?si=5dfCpUIQkI8L87Uo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold mb-4">Análise em Vídeo: O Futuro do Petróleo</h3>
+                    <p class="text-gray-600 mb-6">Nossos especialistas discutem os impactos geopolíticos da reabertura do Estreito de Ormuz para a economia brasileira.</p>
+                    <button class="bg-black text-white px-6 py-3 rounded-full font-bold self-start hover:bg-red-600 transition">Assistir Agora</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-black mb-4">LINDO NEWS</h2>
+            <p class="text-gray-400 text-sm">O portal de notícias mais bonito da web. © 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>
